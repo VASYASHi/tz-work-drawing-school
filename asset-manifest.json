@@ -1,0 +1,29 @@
+{
+  "files": {
+    "main.css": "/tz-work-drawing-school/static/css/main.0514a967.css",
+    "main.js": "/tz-work-drawing-school/static/js/main.7d91833f.js",
+    "static/js/453.9fd1f622.chunk.js": "/tz-work-drawing-school/static/js/453.9fd1f622.chunk.js",
+    "static/media/BERNIERDISTRESSED-REGULAR.OTF": "/tz-work-drawing-school/static/media/BERNIERDISTRESSED-REGULAR.161314438e88e3c9988d.OTF",
+    "static/media/fourFontsTwo.png": "/tz-work-drawing-school/static/media/fourFontsTwo.bcbd7127a7e0b0324a45.png",
+    "static/media/upFonts.png": "/tz-work-drawing-school/static/media/upFonts.d02cd5930307af4f74cb.png",
+    "static/media/twoFontsUp.png": "/tz-work-drawing-school/static/media/twoFontsUp.08406f2c0cf1235c2a7a.png",
+    "static/media/fourFontsOne.png": "/tz-work-drawing-school/static/media/fourFontsOne.c46b0c9776defc0d7245.png",
+    "static/media/fonts.png": "/tz-work-drawing-school/static/media/fonts.f5752d6442ffe1e68ef6.png",
+    "static/media/telegramm.png": "/tz-work-drawing-school/static/media/telegramm.d3aa9c013de804719a65.png",
+    "static/media/watsap.png": "/tz-work-drawing-school/static/media/watsap.00f5276763aee42fe6a4.png",
+    "static/media/upTwoFonts.png": "/tz-work-drawing-school/static/media/upTwoFonts.e1f968a51b76849e0d56.png",
+    "static/media/twoFonts.png": "/tz-work-drawing-school/static/media/twoFonts.a352f75e96adc634f508.png",
+    "static/media/threeFontsTwo.png": "/tz-work-drawing-school/static/media/threeFontsTwo.9a396b1ba699eebf4c94.png",
+    "static/media/threeFontsOne.png": "/tz-work-drawing-school/static/media/threeFontsOne.c850124352e6d30326bf.png",
+    "static/media/threeFontsFour.png": "/tz-work-drawing-school/static/media/threeFontsFour.a2591fc14f0b277e51fe.png",
+    "static/media/threeFontsThree.png": "/tz-work-drawing-school/static/media/threeFontsThree.679228b085ec4993ebf5.png",
+    "index.html": "/tz-work-drawing-school/index.html",
+    "main.0514a967.css.map": "/tz-work-drawing-school/static/css/main.0514a967.css.map",
+    "main.7d91833f.js.map": "/tz-work-drawing-school/static/js/main.7d91833f.js.map",
+    "453.9fd1f622.chunk.js.map": "/tz-work-drawing-school/static/js/453.9fd1f622.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0514a967.css",
+    "static/js/main.7d91833f.js"
+  ]
+}
